@@ -42,6 +42,7 @@ body {
     grid-template-columns: repeat(2, 1fr);
     gap:5px;
     width: max-content;
+    margin-inline: auto;
     grid-auto-rows: 1fr;
     grid-column-gap: 5px;
     grid-row-gap: 5px;
