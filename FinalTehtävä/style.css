@@ -135,6 +135,7 @@ img, video, iframe {
 @media (max-width: 768px) {
   .row {
     flex-direction: column;
+    align-items: center;
   }
   .column {
     width: 100%;
