@@ -95,6 +95,7 @@ body {
     grid-template-columns: 1fr;
     width: min(100%, 28rem);
     margin-inline: auto;
+    text-align: center;
   }
 
   .group1 {
