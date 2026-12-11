@@ -61,7 +61,7 @@ body {
 
 .group1 {
  display: inline-block;
-  background-color: #60a0a9;
+  background-color: #a6e0e9;
   font-family: bubblegum-sans;
   color: #3c75c0;
 
@@ -78,7 +78,7 @@ body {
   transition: .3s;
  }
 .group1:hover {
-  background-color: #88d9e6;
+  background-color: #4cbed0;
   color: #3c75c0;
   border: 2px solid #3c75c0;
   transition: .3s;
