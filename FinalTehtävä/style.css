@@ -51,7 +51,6 @@ body {
     grid-column-gap: 5px;
     grid-row-gap: 5px;
     justify-items: stretch;
-    align-items: inital;
     }
 
 .btn-group.single {
