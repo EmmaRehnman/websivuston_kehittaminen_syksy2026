@@ -15,6 +15,9 @@ body {
             font-size: 50px;
             Text-decoration: underline;
         }
+        h1.page-title {
+            color: #FFCAD4;
+        }
         h2 {
             color: #C08497;
             font-size: 30px;
