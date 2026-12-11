@@ -155,3 +155,7 @@ img, video {
   font-size: 18px;
   line-height: 1.5;
 }
+.carousel-item img {
+  height: 400px;
+  object-fit: cover; /* Rajaa kuvan siististi venyttämättä sitä */
+}
