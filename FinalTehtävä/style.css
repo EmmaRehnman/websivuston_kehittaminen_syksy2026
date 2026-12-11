@@ -93,7 +93,7 @@ body {
 * {
   box-sizing: border-box;
 }
-@media (max-width: 600px) {
+@media (max-width: 768px) {
   body {
     padding: 1rem;
     height: auto;
@@ -116,6 +116,18 @@ body {
   h1,
   h4 {
     font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  h3 {
+    font-size: 1.75rem;
+  }
+
+  .carousel-item img {
+    height: clamp(12rem, 55vw, 25rem);
   }
 }
 
