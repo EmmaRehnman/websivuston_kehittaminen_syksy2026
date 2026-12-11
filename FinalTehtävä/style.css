@@ -38,14 +38,17 @@ body {
 }
 
  .btn-group {
-    width: 100%; max-width: 500px;
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    grid-column-gap: 20px;
-    grid-row-gap: 20px;
+    grid-template-columns: repeat(2, 1fr);
+    gap:5px;
+    width: max-content;
+    grid-auto-rows: 1fr;
+    grid-column-gap: 5px;
+    grid-row-gap: 5px;
     justify-items: stretch;
     align-items: inital;
-}
+    }
+
 
 .group1 {
  display: inline-block;
