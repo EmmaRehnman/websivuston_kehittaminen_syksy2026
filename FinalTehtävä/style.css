@@ -11,8 +11,9 @@ body {
             
         }
         h1 {
-            color:#967AA1;
+            color:#c782e3;
             font-size: 50px;
+            Text-decoration: underline;
         }
         h2 {
             color: #C08497;
@@ -20,8 +21,8 @@ body {
 
         }
         h3 {
-            color: #5f9ab3;
-            font-size: 30px;
+            color: #91acb8;
+            font-size: 42px;
         }
         h4 {
             color: #FFCAD4;
