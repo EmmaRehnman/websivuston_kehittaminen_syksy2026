@@ -82,3 +82,25 @@ body {
 * {
   box-sizing: border-box;
 }
+@media (max-width: 600px) {
+  body {
+    padding: 1rem;
+    height: auto;
+  }
+
+  .btn-group {
+    grid-template-columns: 1fr;
+    width: min(100%, 28rem);
+    margin-inline: auto;
+  }
+
+  .group1 {
+    padding: 1rem;
+    font-size: 1.25rem;
+  }
+
+  h1,
+  h4 {
+    font-size: 2rem;
+  }
+}
