@@ -81,12 +81,12 @@ body {
 
 body {
   margin: 0;
-  padding: 20px; /* Keeps text from touching screen edges */
+  padding: 20px; 
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  align-items: center; /* Centers all child blocks horizontally */
-  text-align: center;  /* Centers text inside headings and paragraphs */
+  align-items: center; 
+  text-align: center;  
 }
 .button-grid {
   display: grid;
